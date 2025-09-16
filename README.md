@@ -147,3 +147,7 @@ Comprehensive documentation is provided to facilitate understanding and translat
 ## Contributing
 
 Contributions are welcome, especially from those interested in COBOL modernization and LLM development. Please see the [Contributing Guidelines](CONTRIBUTING.md) for more information.
+
+## Verification Testing
+
+This repository has been verified for accessibility and development workflow compatibility.
